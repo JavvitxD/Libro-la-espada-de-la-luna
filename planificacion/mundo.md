@@ -151,6 +151,13 @@ Mapa dibujado por el autor: `planificacion/mapa-borrador.png`.
 - Fortalece el cuerpo y las armas, hasta poder **cortar cualquier cosa**.
 - **Solo se aprende en situaciones extremas.** Es muy raro encontrar un maestro capaz de
   enseñarla en tiempos de paz o sin un entrenamiento brutal.
+- **El aura de Jawvit es blanca, como de luz.**
+- **Mismo origen que las runas de espíritu:** el aura y la magia de los Ulrak son dos caminos
+  de una misma fuerza. Uno nace de **la ira y el honor**; el otro, de **la calma y la
+  ambición**. *(Por confirmar cuál es cuál; el autor lo desarrollará más adelante.)*
+- **Los usuarios se sienten entre sí** y reconocen el poder del otro.
+- *Propuesta:* los Ulrak llaman al aura de los lobos ***Shak'ul***, "el colmillo de luz", y
+  le temen desde "El último aullido".
 
 ## La espada de la luna
 - Forjada con el material de una **estrella caída**.

@@ -74,8 +74,9 @@ salida natural para Jawvit y su grupo: cazar bestias (núcleos de éter) y defen
 14. Los reptiles que quedan lanzan **sonidos guturales de miedo** y **huyen hacia las
     montañas**.
 
-*Pendiente:* ¿por qué el capitán reconoce el aura? ¿Estuvo en "El último aullido"?
-¿Qué relación hay entre el aura y la magia de sangre?
+**Por qué el capitán reconoce el aura:** estuvo en "El último aullido" y, sobre todo, los
+usuarios de estos poderes se sienten entre sí (ver "El aura" en `mundo.md`). El origen común
+del aura y las runas es un **misterio de la saga** que se desarrollará más adelante.
 
 ## Ideas por decidir más adelante
 - **Los camaleones asesinos roban la pólvora**: invisibles, se cuelan en el depósito imperial.
