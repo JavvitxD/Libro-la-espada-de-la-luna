@@ -21,8 +21,35 @@ y `personajes.md`; aquí se lleva el control de qué falta.
 
 | Facción | Definido | Falta |
 |---|---|---|
-| **Facción contraria al Imperio** | Se alía con los Ulrak y roba la pólvora | Casi todo |
+| **Facción contraria al Imperio** | Alianza de casa noble + red de comerciantes | Aprobar la propuesta de abajo |
 | **Imperio** | Identidad, Tsargrad, tecnología, pólvora, Tsar, Cornelius, Máximo, nombres | Ejército, casas nobles, religión, economía, conflictos internos |
 | **Ulrak** | Castas, gobierno, magia, guerra, esclavos, Unka, nombres | Territorio y ciudades, religión, conflictos internos, objetivo exacto |
 | **Clanes** (lobo, topo, tejón, zorros, cánidos) | Historia, Jawvit, los Fossor | Relación formal con el Imperio, cómo viven hoy, cultura |
 | **Humanos** | Origen, llegada, magia | Casi todo |
+
+---
+
+## Propuesta: facción contraria al Imperio *(pendiente de aprobar)*
+
+### La Casa Mustela (la cara política)
+- *Mustela* es "comadreja" en latín. Son **armiños**: su piel blanca era el símbolo de la
+  realeza, y ellos se creen más dignos del trono que un conejo.
+- **Líder:** **Livia Mustela**, la matriarca. Elegante, paciente, venenosa.
+- **Resentimiento:** el emperador anterior ejecutó a su esposo por traición (¿con razón?) y
+  la casa perdió su puesto junto al trono.
+- **Plan:** dejar que los Ulrak rompan la muralla para que Tsar quede como el emperador que
+  perdió la pólvora y la muralla. Luego su ejército privado "salva" el Imperio, y su hijo se
+  queda con la corona.
+
+### La Flor Negra (el dinero y los caminos)
+- Red de contrabandistas imperiales que comercian con los Ulrak por los pasos secretos.
+- **Líder:** **Craso**, una **rata** gorda y riquísima (por Marco Licinio Craso, el hombre más
+  rico de Roma). Solo le importa el dinero.
+- **Plan:** la guerra es negocio. Vende armas a los Ulrak y suministros al Imperio, y espera
+  quedarse con el monopolio del comercio con los reptiles.
+
+### Cómo encaja en la historia
+- Livia y Craso se necesitan y no se fían el uno del otro.
+- La Casa Mustela da el acceso al depósito de pólvora; los camaleones Ulrak hacen el robo;
+  la Flor Negra saca la carga por los pasos secretos.
+- La Flor Negra **contrata a Jawvit** y su grupo para escoltar "una carga" (capítulos 12 a 14).
