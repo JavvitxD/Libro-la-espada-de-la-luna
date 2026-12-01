@@ -44,29 +44,38 @@ salida natural para Jawvit y su grupo: cazar bestias (núcleos de éter) y defen
 - **Tsar y Cornelius** detectan la conspiración y la dejan avanzar para atrapar a todos los
   traidores, pero subestiman la ejecución: la pólvora se escapa y la muralla cae.
 
-## Escena clave: la defensa del pueblo fronterizo *(el autor la está contando; en curso)*
+## Escena clave: la defensa del pueblo fronterizo
 1. Jawvit y su grupo van a **recibir la carga** en un **pueblo fronterizo**.
 2. Los intercepta un **contingente de soldados imperiales** que investiga lo ocurrido,
-   al mando de un **toro** *(nombre pendiente)*.
+   al mando del **Capitán Máximo**.
 3. Los Ulrak fueron avisados de que el Imperio los descubrió, y un **contingente de
    mercenarios reptiles** ataca el pueblo.
 4. **Alianza:** Jawvit y los soldados imperiales se unen para defender el pueblo.
 5. En la batalla, un **capitán reptil** diezma a las fuerzas imperiales. Jawvit **no quiere
    usar la espada**.
 6. Un **conejito**, niño del pueblo, está a punto de ser víctima del capitán. Uno de los
-   amigos de Jawvit lo ayuda y queda **incapacitado** *(¿Refr o Björn?)*.
+   amigos de Jawvit, **Björn**, se interpone para protegerlo y queda **incapacitado**.
 7. Jawvit entra en combate: intercambian técnicas de espada. Al verse superado, el capitán
    se ríe: solo usaba **magia de refuerzo**. Activa la **magia de sangre**, se vuelve
    **berserker**, supera a Jawvit, lo estrella contra una casa y está a punto de matarlo.
-8. **Interviene el toro**: se planta uno contra uno. El capitán tiene que llamar a **tres
+8. **Interviene Máximo**: se planta uno contra uno. El capitán tiene que llamar a **tres
    reptiles** de su nivel, que también entran en berserk, para ponerlo contra las cuerdas.
-9. El toro **mata a los tres berserkers**. El capitán usa a un subordinado como **escudo**, le
-   abre un **corte en el pecho** al toro y lo lanza contra una casa. Los escombros lo dejan
+9. Máximo **mata a los tres berserkers**. El capitán usa a un subordinado como **escudo**, le
+   abre un **corte en el pecho** a Máximo y lo lanza contra una casa. Los escombros lo dejan
    **atrapado**, viendo cómo se acerca el reptil.
-10. Jawvit ve a sus amigos, a los soldados y al toro luchar, y **decide usar la espada**. Se
-    levanta. Desata un **aura blanca, como de luz**, muy parecida al poder del capitán
-    reptil. El reptil se queda mirándolo…
-11. *(Continúa…)*
+10. Jawvit ve a sus amigos, a los soldados y a Máximo luchar, y **decide usar la espada**. Se
+    levanta y se interpone entre el reptil y Máximo. Desata un **aura blanca, como de luz**,
+    muy parecida al poder del capitán reptil.
+11. Jawvit mira fijamente al reptil y **desenvaina la espada**. El reptil **retrocede**:
+    **reconoce el aura**. Luego lanza un grito de batalla.
+12. Los dos se lanzan en un **único cruce de espadas**. Todos miran.
+13. Quedan **espalda con espalda**. Jawvit, lleno de heridas, **envaina la espada** y camina
+    hacia adelante. El capitán reptil cae **partido por la mitad**.
+14. Los reptiles que quedan lanzan **sonidos guturales de miedo** y **huyen hacia las
+    montañas**.
+
+*Pendiente:* ¿por qué el capitán reconoce el aura? ¿Estuvo en "El último aullido"?
+¿Qué relación hay entre el aura y la magia de sangre?
 
 ## Ideas por decidir más adelante
 - **Los camaleones asesinos roban la pólvora**: invisibles, se cuelan en el depósito imperial.
