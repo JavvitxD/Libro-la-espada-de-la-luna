@@ -38,6 +38,12 @@ El emperador anterior sacrificó a propósito al clan lobo y a sus aliados en "E
 Las ciudades y pueblos costeros contratan mercenarios contra las incursiones Ulrak. Es una
 salida natural para Jawvit y su grupo: cazar bestias (núcleos de éter) y defender la costa.
 
+## La conspiración del robo
+- La **Casa Mustela** da el acceso al depósito, los **camaleones** Ulrak roban la pólvora y la
+  **Flor Negra** la saca por los pasos secretos, escoltada sin saberlo por Jawvit.
+- **Tsar y Cornelius** detectan la conspiración y la dejan avanzar para atrapar a todos los
+  traidores, pero subestiman la ejecución: la pólvora se escapa y la muralla cae.
+
 ## Ideas por decidir más adelante
 - **Los camaleones asesinos roban la pólvora**: invisibles, se cuelan en el depósito imperial.
   Asesinos contra asesinos frente al clan de Cornelius. *(Al autor le gusta; se decide al

@@ -21,7 +21,7 @@ y `personajes.md`; aquí se lleva el control de qué falta.
 
 | Facción | Definido | Falta |
 |---|---|---|
-| **Facción contraria al Imperio** | Alianza de casa noble + red de comerciantes | Aprobar la propuesta de abajo |
+| **Facción contraria al Imperio** | Casa Mustela + la Flor Negra, plan del robo, papel de Cornelius | Culpa del esposo de Livia, hijo de Livia, territorio de la casa |
 | **Imperio** | Identidad, Tsargrad, tecnología, pólvora, Tsar, Cornelius, Máximo, nombres | Ejército, casas nobles, religión, economía, conflictos internos |
 | **Ulrak** | Castas, gobierno, magia, guerra, esclavos, Unka, nombres | Territorio y ciudades, religión, conflictos internos, objetivo exacto |
 | **Clanes** (lobo, topo, tejón, zorros, cánidos) | Historia, Jawvit, los Fossor | Relación formal con el Imperio, cómo viven hoy, cultura |
@@ -29,7 +29,7 @@ y `personajes.md`; aquí se lleva el control de qué falta.
 
 ---
 
-## Propuesta: facción contraria al Imperio *(pendiente de aprobar)*
+## Facción contraria al Imperio
 
 ### La Casa Mustela (la cara política)
 - *Mustela* es "comadreja" en latín. Son **armiños**: su piel blanca era el símbolo de la
@@ -53,3 +53,11 @@ y `personajes.md`; aquí se lleva el control de qué falta.
 - La Casa Mustela da el acceso al depósito de pólvora; los camaleones Ulrak hacen el robo;
   la Flor Negra saca la carga por los pasos secretos.
 - La Flor Negra **contrata a Jawvit** y su grupo para escoltar "una carga" (capítulos 12 a 14).
+
+### Cornelius y Tsar frente a la conspiración
+- **Lo saben a medias y lo dejan correr:** el clan de asesinos detecta la conspiración, y Tsar
+  y Cornelius deciden dejar que avance para descubrir a **todos** los traidores de una vez.
+- **Pero los engañan en la ejecución:** no esperan a los camaleones ni la rapidez y el tamaño
+  del robo. La pólvora se les escapa y la muralla cae.
+- Su arrogancia es lo que abre la puerta a la invasión: *"creerán tener la victoria, y será su
+  perdición"*. Para Cornelius es una humillación personal que lo vuelve más peligroso.

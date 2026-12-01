@@ -7,7 +7,7 @@
 | Clan tejón | *(sin personajes con nombre aún)* |
 | Imperio | Tsar, Cornelius Justix, Capitán Máximo, el emperador anterior † |
 | Ulrak | Unka el Aniquilador, Gran Pisada Blanca † |
-| Facción contraria al Imperio | *(pendiente)* |
+| Facción contraria al Imperio | Livia Mustela, Craso |
 | Humanos (fuera de Valgrantd) | el aventurero náufrago |
 
 † = muerto antes de que empiece la historia.
@@ -139,7 +139,16 @@ Herreros expertos y zapadores del Imperio. Viven en el poblado de Jawvit.
 ---
 
 ## Facción contraria al Imperio
-*(Pendiente: quiénes son, por qué se alían con los Ulrak.)*
+
+### Livia Mustela — matriarca de la Casa Mustela
+- **Especie:** armiño.
+- Elegante, paciente, venenosa. Quiere la corona para su hijo.
+- El emperador anterior ejecutó a su esposo por traición. *(Pendiente: ¿era culpable?)*
+
+### Craso — líder de la Flor Negra
+- **Especie:** rata, gorda y riquísima.
+- Contrabandista. Solo le importa el dinero; la guerra es su negocio.
+- Contrata a Jawvit para escoltar "una carga".
 
 ---
 

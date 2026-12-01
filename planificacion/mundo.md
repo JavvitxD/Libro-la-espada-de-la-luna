@@ -119,7 +119,8 @@ Mapa dibujado por el autor: `planificacion/mapa-borrador.png`.
   1. **Una casa noble resentida**, que pone la cara política y el acceso dentro del Imperio.
   2. **Una red de comerciantes contrabandistas**, que pone el dinero y los pasos secretos de
      la montaña (flor de la noche, piedras preciosas, armas).
-- *(Propuesta pendiente de aprobar: Casa Mustela y la Flor Negra; ver `facciones.md`.)*
+- **Casa Mustela** (armiños, líder Livia Mustela) y **la Flor Negra** (contrabandistas,
+  líder Craso, una rata). Detalle en `facciones.md`.
 
 ## Nombres
 - **Imperio:** nombres inspirados en el **eslavo eclesiástico y el ruso** (ej. *Царьград /
