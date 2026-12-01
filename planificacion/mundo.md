@@ -18,6 +18,9 @@ Mapa dibujado por el autor: `planificacion/mapa-borrador.png`.
 - **Las Montañas Oscuras**: cordillera en el **noroeste**, a lo largo de la costa norte.
   Lugar inhóspito y peligroso donde rondan bestias mágicas. En su extremo este está el
   **poblado de Jawvit**, donde viven como nómadas los últimos supervivientes del clan lobo.
+  El poblado: 23 tiendas en un saliente protegido por una pared de roca, **la Espalda**.
+  Cerca: el **Valle de los Pinos** y la **Garganta del Cuervo**.
+- **Cuernoblanco:** presa grande de las montañas; uno adulto alimenta al poblado una semana.
 - **El campo de "El último aullido"**: en el **norte**, donde empieza la cadena montañosa,
   entre el poblado de Jawvit y la frontera con los Ulrak. Era agua que **se congeló durante un
   periodo de frío** y abrió un paso para los ejércitos Ulrak, que así rodearon la muralla.
@@ -27,6 +30,11 @@ Mapa dibujado por el autor: `planificacion/mapa-borrador.png`.
   Se llama **Los Islotes del Aullido Final**.
 - **Pantano**: al sur del campo de batalla, en territorio del Imperio.
 - **Bosques del sur**: el sur del Imperio está lleno de bosques con bestias mágicas.
+- **Salinae**: pueblo costero del Imperio, de pescadores y salinas ("salinas" en latín).
+  Contrata mercenarios contra las incursiones Ulrak por mar.
+- **Ad Fines**: pueblo fronterizo, junto a la cordillera. En latín significa "en la
+  frontera" (así se llamaban varios puestos romanos). Allí se juntan las historias de Jawvit
+  y Máximo.
 - **Tsargrad**: capital del Imperio. **Ciudad portuaria**, junto al mar.
   *(Pendiente: en qué costa.)*
 
@@ -193,4 +201,9 @@ Mapa dibujado por el autor: `planificacion/mapa-borrador.png`.
 - Ulfgar, el padre de Jawvit, cayó, pero antes mató en **combate singular al Gran Reptil Blanco**,
   y eso obligó a los Ulrak a retirarse. Sin esa victoria, los lobos habrían desaparecido
   por completo y los Ulrak habrían destruido al menos un tercio del Imperio.
-- *Pendiente:* ¿cuántos años han pasado? ¿Qué edad tenía Jawvit?
+- **Fue hace 15 años.** Jawvit tenía **8**. Su padre le prometió volver con la espada; la
+  espada volvió, él no. *(Pendiente: quién recuperó la espada del hielo.)*
+- **El Colmillo:** así llamaban los lobos al peñasco que cayó sobre el hielo.
+- **La señal:** el plan era retirarse a la orilla y que el cuerno (tres toques) diera la
+  orden de derribar el Colmillo. El cuerno sonó **demasiado pronto**, con los clanes todavía
+  en el hielo. (Insinuación del secreto, sin revelarlo.)

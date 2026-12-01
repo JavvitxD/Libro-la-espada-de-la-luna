@@ -16,6 +16,7 @@ anterior completo, para mantener coherencia de nombres, tono, hechos y voz de ca
   ---
   ```
   `numero` decide el orden en el índice y los botones anterior/siguiente.
+- El prólogo usa `numero: 0` y `etiqueta: "Prólogo"` (la etiqueta reemplaza "Capítulo N").
 - Cambios de escena: una línea con `***`.
 - Diálogos con raya (—), como en la tipografía editorial en español.
 - No poner el título como `#` dentro del texto: el diseño ya lo muestra.

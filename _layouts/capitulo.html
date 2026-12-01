@@ -13,7 +13,7 @@ layout: default
 {% endfor %}
 <article class="capitulo">
   <header class="capitulo-cabecera">
-    <p class="capitulo-numero">Capítulo {{ page.numero }}</p>
+    <p class="capitulo-numero">{% if page.etiqueta %}{{ page.etiqueta }}{% else %}Capítulo {{ page.numero }}{% endif %}</p>
     <h1>{{ page.title }}</h1>
   </header>
 

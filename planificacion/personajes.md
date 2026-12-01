@@ -2,7 +2,7 @@
 
 | Facción | Personajes |
 |---|---|
-| Clan lobo (Montañas Oscuras) | Jawvit, Refr, Björn, Ulfgar † |
+| Clan lobo (Montañas Oscuras) | Jawvit, Refr, Björn, Gunnhild, Torvald, Hrodna, Ulfgar † |
 | Clan topo | Severo Fossor, Lucio Fossor |
 | Clan tejón | *(sin personajes con nombre aún)* |
 | Imperio | Tsar, Cornelius Justix, Capitán Máximo, el emperador anterior † |
@@ -56,6 +56,22 @@ Los tres son los **únicos supervivientes de la cacería de la quimera** (eran 2
 ### Ulfgar — el padre de Jawvit
 - Alfa del clan lobo. Cayó en "El último aullido del lobo" tras matar al Gran Reptil Blanco
   en combate singular, lo que obligó a los Ulrak a retirarse. Una leyenda.
+
+---
+
+### Gunnhild *(creada en el capítulo 1)*
+- Loba anciana, la mayor del poblado. Fue cazadora, guerrera y madre de cuatro cachorros.
+- Lleva las cuentas de la comida. Su mirada todavía hace bajar la cabeza a cualquiera.
+- Vio nacer a Jawvit. Le dice: *"Váyanse con la primera luz. Y vuelvan."*
+
+### Torvald *(creado en el capítulo 1)*
+- Lobo de pelaje casi blanco, de la edad que tendría Ulfgar. Una sola oreja, la pierna
+  derecha rígida. Sobreviviente de "El último aullido".
+- Desprecia al Imperio y no quiere que Jawvit trabaje para él.
+
+### Hrodna *(creada en el prólogo)*
+- Loba alfa, compañera de armas de Ulfgar en "El último aullido". Lucha con lanza.
+- *(Pendiente: ¿sobrevivió?)*
 
 ---
 

@@ -1,6 +1,6 @@
 # Plan de capítulos — Primer libro (versión 2)
 
-**Propuesta para revisar.** Lo marcado como **(idea)** lo propuso Claude y está por confirmar.
+**Orden aprobado por el autor.** Lo marcado como **(idea)** lo propuso Claude y está por confirmar.
 **J** = historia de Jawvit · **I** = historia del Imperio (Tsar, Cornelius, Máximo).
 
 ## Cómo está armada la historia
@@ -11,16 +11,17 @@
   el robo los supera → Máximo investiga → descubren al hijo de Ulfgar.
 - **Gran clímax de acción:** capítulos 15 y 16 (el aura blanca). **Final:** capítulo 20.
 
-## Prólogo (opcional) — El último aullido · *Ulfgar*
+## Prólogo — El último aullido · *Ulfgar*
 - La batalla sobre el mar congelado. Ulfgar mata a Gran Pisada Blanca. La montaña ruge…
   Corte en negro antes de revelar el secreto.
+- **Estado:** escrito (borrador 1) — `capitulos/00-el-ultimo-aullido.md`
 
 ## Parte 1 — Las Montañas Oscuras
 
 ### 1. Hambre · *J*
 - Cacería fallida; el poblado se muere de hambre. Jawvit, Refr, Björn. Lucio Fossor le hace
   mantenimiento a la espada. Jawvit decide partir.
-- **Estado:** pendiente
+- **Estado:** escrito (borrador 1) — `capitulos/01-hambre.md`
 
 ### 2. Lo que callan los borrachos · *J*
 - Despedida. Severo Fossor, borracho, suelta algo raro sobre Ulfgar y se arrepiente al instante.
@@ -44,7 +45,7 @@
 - **Estado:** pendiente
 
 ### 6. La Mandíbula · *J*
-- Pueblo costero **(nombre pendiente)**. Venden los núcleos. Contrato de mercenarios contra
+- Pueblo costero de **Salinae**. Venden los núcleos. Contrato de mercenarios contra
   las incursiones.
 - **Estado:** pendiente
 
@@ -84,7 +85,7 @@
 - **Estado:** pendiente
 
 ### 14. El pueblo fronterizo · *J* — las dos historias se juntan
-- Jawvit llega a recibir la carga. El contingente de **Máximo** los intercepta: sospechosos.
+- Jawvit llega a **Ad Fines** para recibir la carga. El contingente de **Máximo** los intercepta: sospechosos.
 - **Estado:** pendiente
 
 ### 15. Escamas en la niebla · *J*
@@ -112,5 +113,7 @@
 - **Estado:** pendiente
 
 ### 20. El asedio · *J*
-- Desde una cima, Jawvit ve la **Gran Muralla y el castillo bajo asedio**. **Fin del primer libro.**
+- Desde una cima, Jawvit ve la **Gran Muralla y el castillo bajo asedio**, y ve **la
+  explosión** que abre la muralla. **Fin del primer libro.** Todo lo que pasa después queda
+  para el segundo libro.
 - **Estado:** pendiente

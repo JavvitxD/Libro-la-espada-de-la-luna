@@ -84,8 +84,9 @@ del aura y las runas es un **misterio de la saga** que se desarrollará más ade
   llegar a ese punto.)*
 
 ## Final del primer libro
-Jawvit ve **a lo lejos la Gran Muralla y el castillo bajo asedio**. La invasión Ulrak ha
-comenzado. Es un final abierto, un gancho para la segunda entrega.
+Jawvit ve **a lo lejos la Gran Muralla y el castillo bajo asedio**, y ve **la explosión**
+que abre la muralla. La invasión Ulrak ha comenzado. Todo lo que pasa después queda para la
+segunda entrega.
 
 ## Pendiente
 - ¿Qué pasa en medio del viaje? (Plan de capítulos)

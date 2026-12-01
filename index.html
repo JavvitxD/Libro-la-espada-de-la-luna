@@ -30,7 +30,7 @@ layout: default
     {% for c in capitulos %}
       <li>
         <a href="{{ c.url | relative_url }}">
-          <span class="indice-numero">{{ c.numero }}</span>
+          <span class="indice-numero">{% if c.etiqueta %}✦{% else %}{{ c.numero }}{% endif %}</span>
           <span class="indice-titulo">{{ c.title }}</span>
         </a>
       </li>
