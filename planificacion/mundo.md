@@ -45,6 +45,11 @@ Mapa dibujado por el autor: `planificacion/mapa-borrador.png`.
 - Protegido en las sombras por el **clan de asesinos** de Cornelius Justix (búho).
   *(Pendiente: nombre del clan.)*
 - Tecnología **steampunk**: mosquetes, trenes, maquinaria de vapor.
+- **Exoesqueletos mecánicos**: algunos guerreros los usan para potenciar su fuerza, ya que no
+  tienen magia como los Ulrak.
+- **Linaje de toros guerreros**: familia fiel al emperador desde siempre. Son los guerreros
+  físicamente más parecidos a los reptiles. Combinan fuerza bruta, exoesqueletos y artes
+  marciales.
 - Está a punto de descubrir la **pólvora y los explosivos**, y cree que con ellos tiene
   asegurada la victoria. Será su perdición (ver `trama.md`).
 

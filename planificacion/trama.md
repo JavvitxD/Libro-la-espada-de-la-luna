@@ -44,6 +44,30 @@ salida natural para Jawvit y su grupo: cazar bestias (núcleos de éter) y defen
 - **Tsar y Cornelius** detectan la conspiración y la dejan avanzar para atrapar a todos los
   traidores, pero subestiman la ejecución: la pólvora se escapa y la muralla cae.
 
+## Escena clave: la defensa del pueblo fronterizo *(el autor la está contando; en curso)*
+1. Jawvit y su grupo van a **recibir la carga** en un **pueblo fronterizo**.
+2. Los intercepta un **contingente de soldados imperiales** que investiga lo ocurrido,
+   al mando de un **toro** *(nombre pendiente)*.
+3. Los Ulrak fueron avisados de que el Imperio los descubrió, y un **contingente de
+   mercenarios reptiles** ataca el pueblo.
+4. **Alianza:** Jawvit y los soldados imperiales se unen para defender el pueblo.
+5. En la batalla, un **capitán reptil** diezma a las fuerzas imperiales. Jawvit **no quiere
+   usar la espada**.
+6. Un **conejito**, niño del pueblo, está a punto de ser víctima del capitán. Uno de los
+   amigos de Jawvit lo ayuda y queda **incapacitado** *(¿Refr o Björn?)*.
+7. Jawvit entra en combate: intercambian técnicas de espada. Al verse superado, el capitán
+   se ríe: solo usaba **magia de refuerzo**. Activa la **magia de sangre**, se vuelve
+   **berserker**, supera a Jawvit, lo estrella contra una casa y está a punto de matarlo.
+8. **Interviene el toro**: se planta uno contra uno. El capitán tiene que llamar a **tres
+   reptiles** de su nivel, que también entran en berserk, para ponerlo contra las cuerdas.
+9. El toro **mata a los tres berserkers**. El capitán usa a un subordinado como **escudo**, le
+   abre un **corte en el pecho** al toro y lo lanza contra una casa. Los escombros lo dejan
+   **atrapado**, viendo cómo se acerca el reptil.
+10. Jawvit ve a sus amigos, a los soldados y al toro luchar, y **decide usar la espada**. Se
+    levanta. Desata un **aura blanca, como de luz**, muy parecida al poder del capitán
+    reptil. El reptil se queda mirándolo…
+11. *(Continúa…)*
+
 ## Ideas por decidir más adelante
 - **Los camaleones asesinos roban la pólvora**: invisibles, se cuelan en el depósito imperial.
   Asesinos contra asesinos frente al clan de Cornelius. *(Al autor le gusta; se decide al
